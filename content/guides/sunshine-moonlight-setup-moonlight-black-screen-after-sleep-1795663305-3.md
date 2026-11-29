@@ -17,7 +17,7 @@ You wake your Sunshine host from sleep, reconnect Moonlight, and get a connected
 
 ## Check the host display state
 
-On the Sunshine host, look at the physical monitor or a local remote session. If the screen is also black, the host display did not wake correctly. Press a key or move the mouse to wake it, then wait five seconds. If the local screen returns but Moonlight stays black, the capture source is stale. In Sunshine, open the web UI and check the active display and encoder status. A missing or zero-resolution display means the capture target is invalid.
+On the Sunshine host, look at the physical monitor or a local remote session. If the screen is also black, the host display did not wake correctly. Press a key or move the mouse to wake it, then wait five seconds. If the local screen returns but Moonlight stays black, that alone does not prove the capture source is stale. Check three branches separately: the local display is actually rendering content; the Sunshine log shows a current capture/encode frame; and the Moonlight client is decoding a stream (not merely connected). A zero-resolution or missing display in the Sunshine web UI supports a capture-target problem; a healthy capture log with a black client points to the encoder, network, or client decode path.
 
 ## Verify the encoder output
 
@@ -31,8 +31,4 @@ With the host awake and the service restarted, connect Moonlight and wait ten se
 
 If restarting the service does not help, reboot the host and retest. If the stream worked before a recent driver or Sunshine update, roll back that change. Keep a note of the last working configuration so you can restore it.
 
-If these checks do not restore the frame,
-
-![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Sunshine log and display details.
+If these checks do not restore the frame, include the local display state, the last Sunshine capture/encode log lines, the active encoder, and the Moonlight client/device in your request. [Ask for help](/#consult) with your Sunshine log and display details.
