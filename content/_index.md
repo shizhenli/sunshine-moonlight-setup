@@ -24,7 +24,7 @@ test_kicker: HOW WE TEST
 test_heading: Find the failing layer, then prove the fix.
 scope_kicker: SERVICE SCOPE
 scope_heading: What is included
-scope_note: The session covers one agreed device and one verified path. Anything outside the written scope is quoted separately before work starts.
+scope_note: This session covers one Windows Sunshine host and one Moonlight client on the agreed network path, including display, encoder, audio, and controller checks. Additional hosts, clients, games, or network cabling are quoted before starting.
 faq_kicker: FAQ
 faq_heading: Before you book
 consult_heading: Tell us what is happening.
