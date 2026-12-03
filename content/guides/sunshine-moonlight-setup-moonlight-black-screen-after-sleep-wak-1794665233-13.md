@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder – Restore the Stream"
 description: "Troubleshoot Moonlight black screen after sleep by checking wake, display, and encoder settings on the Sunshine host. Follow these steps to restore streaming."
-seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder Fix"
+seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder – Restore the Stream"
 seo_description: "Troubleshoot Moonlight black screen after sleep by checking wake, display, and encoder settings on the Sunshine host. Follow these steps to restore streaming."
 keywords:
   - "Moonlight Black Screen After Sleep: Wake, Display, Encoder"

@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Shows No Host: Diagnosing Sunshine Discovery on Your LAN"
 description: "Moonlight can't find your Sunshine host? Follow these step-by-step checks to diagnose discovery, verify the fix, and recover if needed."
-seo_title: "Sunshine Host Not Found: Fix Moonlight Discovery Before Pairing"
+seo_title: "Moonlight Shows No Host: Diagnosing Sunshine Discovery on Your LAN"
 seo_description: "Moonlight can't find your Sunshine host? Follow these step-by-step checks to diagnose discovery, verify the fix, and recover if needed."
 keywords:
   - "sunshine host not found"

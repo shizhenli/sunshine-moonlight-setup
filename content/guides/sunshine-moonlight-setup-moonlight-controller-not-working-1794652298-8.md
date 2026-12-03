@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Controller Not Working in Stream: Restore Input Delivery"
 description: "Controller input not reaching the host in Moonlight? Follow these checks to restore input delivery without reinstalling everything."
-seo_title: "Moonlight Controller Not Working in Stream: Fix Input Delivery"
+seo_title: "Moonlight Controller Not Working in Stream: Restore Input Delivery"
 seo_description: "Controller input not reaching the host in Moonlight? Follow these checks to restore input delivery without reinstalling everything."
 keywords:
   - "moonlight controller not working"

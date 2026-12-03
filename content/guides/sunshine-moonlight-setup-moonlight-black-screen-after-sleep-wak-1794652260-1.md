@@ -1,7 +1,7 @@
 ---
 title: "Wake, Display, Encoder: Fixing Moonlight's Black Frame After Sleep"
 description: "Troubleshoot Moonlight's black screen after sleep by checking wake state, display output, and encoder settings on the Sunshine host. Step-by-step diagnosis and recovery."
-seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder Fix"
+seo_title: "Wake, Display, Encoder: Fixing Moonlight's Black Frame After Sleep"
 seo_description: "Troubleshoot Moonlight's black screen after sleep by checking wake state, display output, and encoder settings on the Sunshine host. Step-by-step diagnosis and recovery."
 keywords:
   - "Moonlight Black Screen After Sleep: Wake, Display, Encoder"

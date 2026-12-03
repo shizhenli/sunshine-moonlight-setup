@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Cannot Find the Host: A Controlled Discovery Check"
 description: "Moonlight shows no host or cannot pair with Sunshine? Run this controlled discovery check to restore the expected moonlight cannot find the host step."
-seo_title: "Sunshine Moonlight Not Connecting: Fix Host Discovery"
+seo_title: "Moonlight Cannot Find the Host: A Controlled Discovery Check"
 seo_description: "Moonlight shows no host or cannot pair with Sunshine? Run this controlled discovery check to restore the expected moonlight cannot find the host step."
 keywords:
   - "sunshine moonlight not connecting"

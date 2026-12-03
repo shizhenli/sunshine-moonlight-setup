@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder — Restore the Host Frame"
 description: "Troubleshoot Moonlight black screen after sleep by checking host wake, display state, and encoder. Step-by-step diagnosis and verification."
-seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder Fix"
+seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder — Restore the Host Frame"
 seo_description: "Troubleshoot Moonlight black screen after sleep by checking host wake, display state, and encoder. Step-by-step diagnosis and verification."
 keywords:
   - "Moonlight Black Screen After Sleep: Wake, Display, Encoder"

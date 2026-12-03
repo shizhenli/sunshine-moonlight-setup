@@ -1,7 +1,7 @@
 ---
 title: "Controller Input Lost in Moonlight Stream: A Step-by-Step Fix"
 description: "Controller input not reaching the host during a Moonlight stream? Follow these practical checks to diagnose and restore controller functionality in Sunshine."
-seo_title: "Moonlight Controller Not Working in Stream? Fix Input Delivery"
+seo_title: "Controller Input Lost in Moonlight Stream: A Step-by-Step Fix"
 seo_description: "Controller input not reaching the host during a Moonlight stream? Follow these practical checks to diagnose and restore controller functionality in Sunshine."
 keywords:
   - "moonlight controller not working"

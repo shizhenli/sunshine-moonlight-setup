@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Capture the Host Frame Before You Reconnect"
 description: "Fix a Moonlight black screen after sleep by capturing the host's frame, checking the display and encoder state, and verifying recovery without re-pairing."
-seo_title: "Moonlight Black Screen After Sleep: Host Frame Check"
+seo_title: "Moonlight Black Screen After Sleep: Capture the Host Frame Before You Reconnect"
 seo_description: "Fix a Moonlight black screen after sleep by capturing the host's frame, checking the display and encoder state, and verifying recovery without re-pairing."
 keywords:
   - "moonlight black screen after sleep"

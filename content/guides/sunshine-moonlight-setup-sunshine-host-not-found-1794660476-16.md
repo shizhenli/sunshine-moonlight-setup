@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Host Not Found: A Controlled Diagnosis for Moonlight Discovery"
 description: "Moonlight can't find your Sunshine host? Follow this controlled diagnosis to check network, firewall, and service status, then verify pairing. Includes rollback and help link."
-seo_title: "Sunshine Host Not Found? Fix Moonlight Discovery Step"
+seo_title: "Sunshine Host Not Found: A Controlled Diagnosis for Moonlight Discovery"
 seo_description: "Moonlight can't find your Sunshine host? Follow this controlled diagnosis to check network, firewall, and service status, then verify pairing. Includes rollback and help link."
 keywords:
   - "sunshine host not found"

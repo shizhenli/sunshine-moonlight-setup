@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Moonlight Not Connecting: Host Discovery Fails Before Pairing"
 description: "Moonlight can't find your Sunshine host? Follow these practical checks to diagnose discovery and pairing issues before you reset anything."
-seo_title: "Sunshine Moonlight Not Connecting: Fix Host Discovery"
+seo_title: "Sunshine Moonlight Not Connecting: Host Discovery Fails Before Pairing"
 seo_description: "Moonlight can't find your Sunshine host? Follow these practical checks to diagnose discovery and pairing issues before you reset anything."
 keywords:
   - "sunshine moonlight not connecting"

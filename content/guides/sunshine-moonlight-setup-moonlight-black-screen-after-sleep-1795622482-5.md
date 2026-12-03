@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Is the Host Sending a Frame?"
 description: "Fix Moonlight black screen after sleep by checking whether Sunshine's host is sending a valid frame, then verify with a controlled reconnect test."
-seo_title: "Moonlight Black Screen After Sleep: Host Frame Check"
+seo_title: "Moonlight Black Screen After Sleep: Is the Host Sending a Frame?"
 seo_description: "Fix Moonlight black screen after sleep by checking whether Sunshine's host is sending a valid frame, then verify with a controlled reconnect test."
 keywords:
   - "moonlight black screen after sleep"

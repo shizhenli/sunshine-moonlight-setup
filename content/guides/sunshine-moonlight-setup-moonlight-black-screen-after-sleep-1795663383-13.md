@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Verify the Host Frame Before Reconnecting"
 description: "Fix the Moonlight black screen after sleep by verifying the host frame, checking display wake and encoder state, then testing with a fresh session."
-seo_title: "Moonlight Black Screen After Sleep: Host Frame Check"
+seo_title: "Moonlight Black Screen After Sleep: Verify the Host Frame Before Reconnecting"
 seo_description: "Fix the Moonlight black screen after sleep by verifying the host frame, checking display wake and encoder state, then testing with a fresh session."
 keywords:
   - "moonlight black screen after sleep"

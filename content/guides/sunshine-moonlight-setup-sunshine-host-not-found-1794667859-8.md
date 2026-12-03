@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Can't Find Sunshine Host: Check the Discovery Path Before Pairing"
 description: "Moonlight shows no host or cannot pair with Sunshine. Walk through the discovery path step by step to isolate the failure and restore the expected outcome."
-seo_title: "Sunshine Host Not Found: Fix Moonlight Discovery Before Pairing"
+seo_title: "Moonlight Can't Find Sunshine Host: Check the Discovery Path Before Pairing"
 seo_description: "Moonlight shows no host or cannot pair with Sunshine. Walk through the discovery path step by step to isolate the failure and restore the expected outcome."
 keywords:
   - "sunshine host not found"

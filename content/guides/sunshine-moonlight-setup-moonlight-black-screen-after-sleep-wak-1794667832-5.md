@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Is the Host Sending a Black Frame?"
 description: "Troubleshoot Moonlight black screen after sleep by checking wake state, display output, and encoder on the Sunshine host. Step-by-step diagnosis and recovery."
-seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder"
+seo_title: "Moonlight Black Screen After Sleep: Is the Host Sending a Black Frame?"
 seo_description: "Troubleshoot Moonlight black screen after sleep by checking wake state, display output, and encoder on the Sunshine host. Step-by-step diagnosis and recovery."
 keywords:
   - "Moonlight Black Screen After Sleep: Wake, Display, Encoder"

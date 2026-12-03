@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Controller Not Working in Stream: Isolate Input Delivery"
 description: "Troubleshoot Moonlight controller not working in stream: verify host input, client detection, and Sunshine gamepad settings to restore controller input."
-seo_title: "Moonlight Controller Not Working in Stream: Fix Input Delivery"
+seo_title: "Moonlight Controller Not Working in Stream: Isolate Input Delivery"
 seo_description: "Troubleshoot Moonlight controller not working in stream: verify host input, client detection, and Sunshine gamepad settings to restore controller input."
 keywords:
   - "moonlight controller not working"

@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Can't Find Host? Diagnose Sunshine Discovery Before Pairing"
 description: "Moonlight shows no host or won't pair? Diagnose Sunshine discovery step-by-step, verify with a ping test, and recover safely if changes fail."
-seo_title: "Sunshine Moonlight Not Connecting: Fix Host Discovery"
+seo_title: "Moonlight Can't Find Host? Diagnose Sunshine Discovery Before Pairing"
 seo_description: "Moonlight shows no host or won't pair? Diagnose Sunshine discovery step-by-step, verify with a ping test, and recover safely if changes fail."
 keywords:
   - "sunshine moonlight not connecting"

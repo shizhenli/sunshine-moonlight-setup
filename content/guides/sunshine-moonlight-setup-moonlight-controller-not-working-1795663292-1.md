@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Controller Not Working: Is Input Reaching the Host?"
 description: "Controller input not reaching the host during a Moonlight stream? Follow these checks to isolate the input path and restore controller control."
-seo_title: "Moonlight Controller Not Working: Fix Input Delivery in Stream"
+seo_title: "Moonlight Controller Not Working: Is Input Reaching the Host?"
 seo_description: "Controller input not reaching the host during a Moonlight stream? Follow these checks to isolate the input path and restore controller control."
 keywords:
   - "moonlight controller not working"

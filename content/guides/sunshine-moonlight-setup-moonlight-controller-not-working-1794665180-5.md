@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Controller Not Working: Verify Input Reaches the Sunshine Host"
 description: "Stream runs but controller input never reaches the Sunshine host? Follow this focused check to confirm whether Moonlight or the host is dropping input, then restore control."
-seo_title: "Moonlight Controller Not Working in Stream? Fix Input Delivery"
+seo_title: "Moonlight Controller Not Working: Verify Input Reaches the Sunshine Host"
 seo_description: "Stream runs but controller input never reaches the Sunshine host? Follow this focused check to confirm whether Moonlight or the host is dropping input, then restore control."
 keywords:
   - "moonlight controller not working"

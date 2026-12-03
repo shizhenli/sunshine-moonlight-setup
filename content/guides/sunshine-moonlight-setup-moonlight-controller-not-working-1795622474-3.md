@@ -1,7 +1,7 @@
 ---
 title: "Controller Input Lost in Moonlight Stream: A Step-by-Step Diagnosis"
 description: "Stream runs but controller input doesn't reach the host? Follow these checks to restore controller function in Moonlight."
-seo_title: "Moonlight Controller Not Working: Fix Input Delivery in Stream"
+seo_title: "Controller Input Lost in Moonlight Stream: A Step-by-Step Diagnosis"
 seo_description: "Stream runs but controller input doesn't reach the host? Follow these checks to restore controller function in Moonlight."
 keywords:
   - "moonlight controller not working"

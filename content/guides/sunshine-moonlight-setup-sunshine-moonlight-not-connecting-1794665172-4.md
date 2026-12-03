@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Moonlight Not Connecting: Clear the Host Discovery Block"
 description: "Moonlight can't find your Sunshine host? Follow these practical checks to clear host discovery and pairing issues before a controlled diagnosis."
-seo_title: "Sunshine Moonlight Not Connecting: Fix Host Discovery"
+seo_title: "Sunshine Moonlight Not Connecting: Clear the Host Discovery Block"
 seo_description: "Moonlight can't find your Sunshine host? Follow these practical checks to clear host discovery and pairing issues before a controlled diagnosis."
 keywords:
   - "sunshine moonlight not connecting"

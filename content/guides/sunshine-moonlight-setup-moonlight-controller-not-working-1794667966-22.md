@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Controller Not Working: Verify Input Delivery Before Reconnecting"
 description: "Controller input not reaching the host in Sunshine Moonlight? Follow these checks to verify input delivery and restore controller function in stream."
-seo_title: "Moonlight Controller Not Working: Fix Input Delivery in Stream"
+seo_title: "Moonlight Controller Not Working: Verify Input Delivery Before Reconnecting"
 seo_description: "Controller input not reaching the host in Sunshine Moonlight? Follow these checks to verify input delivery and restore controller function in stream."
 keywords:
   - "moonlight controller not working"

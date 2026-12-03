@@ -1,7 +1,7 @@
 ---
 title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder — A Step-by-Step Host Frame Check"
 description: "Moonlight streams a black frame after the host sleeps. Work through wake, display, and encoder checks on the Sunshine host to restore the picture."
-seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder Fix"
+seo_title: "Moonlight Black Screen After Sleep: Wake, Display, Encoder — A Step-by-Step Host Frame Check"
 seo_description: "Moonlight streams a black frame after the host sleeps. Work through wake, display, and encoder checks on the Sunshine host to restore the picture."
 keywords:
   - "Moonlight Black Screen After Sleep: Wake, Display, Encoder"

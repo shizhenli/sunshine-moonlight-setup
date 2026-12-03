@@ -1,7 +1,7 @@
 ---
 title: "Controller Input Not Reaching Host in Moonlight Stream: Fix the Delivery Path"
 description: "Stream runs but controller input doesn't reach the host? Follow these step-by-step checks to restore controller delivery in Sunshine and Moonlight."
-seo_title: "Moonlight Controller Not Working in Stream: Fix Input Delivery"
+seo_title: "Controller Input Not Reaching Host in Moonlight Stream: Fix the Delivery Path"
 seo_description: "Stream runs but controller input doesn't reach the host? Follow these step-by-step checks to restore controller delivery in Sunshine and Moonlight."
 keywords:
   - "moonlight controller not working"

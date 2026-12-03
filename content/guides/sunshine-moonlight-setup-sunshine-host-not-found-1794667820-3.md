@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Host Not Found: A Practical Troubleshooting Guide"
 description: "Moonlight cannot find your Sunshine host? Follow these practical checks to diagnose discovery and pairing issues."
-seo_title: "Sunshine Host Not Found: Fix Moonlight Discovery"
+seo_title: "Sunshine Host Not Found: A Practical Troubleshooting Guide"
 seo_description: "Moonlight cannot find your Sunshine host? Follow these practical checks to diagnose discovery and pairing issues."
 keywords:
   - "sunshine host not found"

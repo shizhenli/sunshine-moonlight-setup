@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Host Not Found: A Step-by-Step Discovery Check for Moonlight"
 description: "Moonlight shows no host or cannot pair with Sunshine? Follow these practical checks to diagnose and restore host discovery before pairing."
-seo_title: "Sunshine Host Not Found? Fix Moonlight Discovery Step"
+seo_title: "Sunshine Host Not Found: A Step-by-Step Discovery Check for Moonlight"
 seo_description: "Moonlight shows no host or cannot pair with Sunshine? Follow these practical checks to diagnose and restore host discovery before pairing."
 keywords:
   - "sunshine host not found"

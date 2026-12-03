@@ -1,7 +1,7 @@
 ---
 title: "Sunshine Moonlight Not Connecting: Fix the Host Discovery Step"
 description: "Moonlight can't find your Sunshine host? Follow these practical checks to diagnose host discovery, pairing, and firewall issues before reconnecting."
-seo_title: "Sunshine Moonlight Not Connecting: Fix Host Discovery"
+seo_title: "Sunshine Moonlight Not Connecting: Fix the Host Discovery Step"
 seo_description: "Moonlight can't find your Sunshine host? Follow these practical checks to diagnose host discovery, pairing, and firewall issues before reconnecting."
 keywords:
   - "sunshine moonlight not connecting"
