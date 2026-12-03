@@ -35,8 +35,6 @@ After these changes, restart Moonlight and refresh the host list. The host shoul
 
 If manual IP entry works but auto-discovery doesn't, you can keep using manual entry as a temporary workaround. Revert any firewall changes if they cause other network problems.
 
-If you're still stuck,
+If you're still stuck, [ask for help](/#consult) for a guided diagnosis.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) for a guided diagnosis.

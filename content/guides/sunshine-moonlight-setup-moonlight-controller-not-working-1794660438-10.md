@@ -35,8 +35,6 @@ With the stream active, open a controller test page or the host's game controlle
 
 If switching input mode or permissions makes things worse, revert to the previous setting, reconnect, and retest before changing anything else.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your Moonlight version and host OS.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Moonlight version and host OS.

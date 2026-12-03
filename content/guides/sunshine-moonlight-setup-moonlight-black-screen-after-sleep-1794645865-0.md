@@ -31,8 +31,6 @@ Start a fresh stream from Moonlight. If the desktop appears within a few seconds
 
 If changes make things worse, revert the display and resolution settings to their previous values and restart the Sunshine service. Keep a note of the working configuration before you adjust anything else.
 
-If the black frame persists after these checks,
+If the black frame persists after these checks, [ask for help](/#consult) with your host display setup and the exact step where the frame goes black.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host display setup and the exact step where the frame goes black.

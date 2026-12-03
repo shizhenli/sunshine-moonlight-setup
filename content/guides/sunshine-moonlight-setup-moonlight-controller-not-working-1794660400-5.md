@@ -31,8 +31,6 @@ Start a stream and open a simple gamepad tester on the host. Press each button a
 
 If changes make things worse, revert the Sunshine input settings to their previous state and restart the Sunshine service. Re-pair the client if needed. Keep a note of working configurations before experimenting.
 
-If the controller still does not reach the host after these checks,
+If the controller still does not reach the host after these checks, [ask for help](/#consult) with your Moonlight and Sunshine versions and the tester results.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Moonlight and Sunshine versions and the tester results.

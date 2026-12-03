@@ -31,8 +31,6 @@ Disconnect the current stream completely. Reconnect the controller, then start a
 
 If changes make things worse, revert to your previous Moonlight and Sunshine versions and reconnect. Keep a note of the working configuration before adjusting input settings so you can restore it.
 
-If the **moonlight controller not working** issue persists after these checks,
+If the **moonlight controller not working** issue persists after these checks, [ask for help](/#consult) with your Moonlight input list and Sunshine UI details.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Moonlight input list and Sunshine UI details.

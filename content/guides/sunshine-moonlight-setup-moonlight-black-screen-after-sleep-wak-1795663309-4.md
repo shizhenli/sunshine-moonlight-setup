@@ -33,8 +33,6 @@ Play a short video or open a window with motion on the host, then reconnect Moon
 
 ## Rollback and recovery
 
-If switching the encoder makes things worse, revert to the original encoder setting and restart Sunshine. If the host becomes unreachable, reboot it locally and reconnect. For a guided check of your host configuration,
+If switching the encoder makes things worse, revert to the original encoder setting and restart Sunshine. If the host becomes unreachable, reboot it locally and reconnect. For a guided check of your host configuration, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

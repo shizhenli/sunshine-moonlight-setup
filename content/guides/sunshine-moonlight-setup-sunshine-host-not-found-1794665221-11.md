@@ -33,8 +33,6 @@ After these checks, restart Sunshine and Moonlight. In Moonlight, the host shoul
 
 ## Rollback and Recovery
 
-If changes to firewall or network settings didn't help, revert them to their previous state to avoid breaking other services. Then document the exact error and your network setup before seeking further help. For guided diagnosis,
+If changes to firewall or network settings didn't help, revert them to their previous state to avoid breaking other services. Then document the exact error and your network setup before seeking further help. For guided diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

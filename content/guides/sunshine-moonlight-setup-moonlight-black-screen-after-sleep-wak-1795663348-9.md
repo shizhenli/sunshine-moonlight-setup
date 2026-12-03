@@ -33,10 +33,8 @@ With the host awake and display active, start a new Moonlight stream. If you see
 
 ## Rollback and recovery
 
-If changes worsen the issue, revert to your previous encoder settings and restart Sunshine. For persistent problems,
+If changes worsen the issue, revert to your previous encoder settings and restart Sunshine. For persistent problems, [ask for help](/#consult) to get personalized assistance.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) to get personalized assistance.
 
 By following these steps, you can resolve the **Moonlight Black Screen After Sleep: Wake, Display, Encoder** issue and restore your stream.

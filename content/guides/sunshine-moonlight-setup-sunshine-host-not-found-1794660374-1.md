@@ -33,8 +33,6 @@ After any change, close Moonlight completely, reopen it, and check whether the h
 
 ## Rollback and Recovery
 
-If manual entry or firewall changes make things worse, revert the last change and return to the browser reachability test to re-establish a known state before trying again. If the host remains unreachable from every client,
+If manual entry or firewall changes make things worse, revert the last change and return to the browser reachability test to re-establish a known state before trying again. If the host remains unreachable from every client, [ask for help](/#consult) with the browser test result and the exact port number.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with the browser test result and the exact port number.

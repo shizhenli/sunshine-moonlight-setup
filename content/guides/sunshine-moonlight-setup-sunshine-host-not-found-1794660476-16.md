@@ -33,8 +33,6 @@ With firewall rules applied, restart Moonlight and refresh the host list. The Su
 
 ## Rollback and Recovery
 
-If changes break connectivity, revert firewall rules to their previous state and restart Sunshine. Keep a note of the original port configuration. For persistent issues,
+If changes break connectivity, revert firewall rules to their previous state and restart Sunshine. Keep a note of the original port configuration. For persistent issues, [ask for help](/#consult) before altering network settings further.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) before altering network settings further.

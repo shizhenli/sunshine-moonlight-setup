@@ -33,8 +33,6 @@ If you recently updated Sunshine or Moonlight, revert to the previous version. U
 
 ## Final Verification
 
-After making changes, restart both Sunshine and Moonlight, reconnect, and test in a stream. If the controller still doesn't work, consult the Sunshine logs for input-related errors. For personalized assistance,
+After making changes, restart both Sunshine and Moonlight, reconnect, and test in a stream. If the controller still doesn't work, consult the Sunshine logs for input-related errors. For personalized assistance, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ Start a fresh Moonlight session and watch for the first frame. A normal result i
 
 ## Rollback and recovery
 
-If changes make things worse, revert them and restart both Sunshine and Moonlight. Keep the host display awake during testing so you isolate the sleep behavior from other issues. If the black frame persists after a full reboot and a fresh session,
+If changes make things worse, revert them and restart both Sunshine and Moonlight. Keep the host display awake during testing so you isolate the sleep behavior from other issues. If the black frame persists after a full reboot and a fresh session, [ask for help](/#consult) with your Sunshine version and session details.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Sunshine version and session details.

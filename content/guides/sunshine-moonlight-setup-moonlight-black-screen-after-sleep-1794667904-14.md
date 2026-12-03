@@ -31,8 +31,6 @@ Put the host to sleep, wake it, confirm the physical monitor is live, then conne
 
 ## Rollback note
 
-If restarting the Sunshine service or reseating the cable makes things worse, revert to your previous display and encoder settings before changing anything else. For guided diagnosis,
+If restarting the Sunshine service or reseating the cable makes things worse, revert to your previous display and encoder settings before changing anything else. For guided diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

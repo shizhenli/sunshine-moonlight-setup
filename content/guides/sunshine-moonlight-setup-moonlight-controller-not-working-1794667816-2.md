@@ -30,8 +30,6 @@ Reconnect Moonlight, start a stream, and open the host's gamepad tester again. P
 ## Rollback note
 If changes to Sunshine input settings made things worse, revert to the previous configuration and restart the host service before retesting.
 
-If these checks do not resolve your **moonlight controller not working** issue,
+If these checks do not resolve your **moonlight controller not working** issue, [ask for help](/#consult) with your host OS, client device, and connection type.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, client device, and connection type.

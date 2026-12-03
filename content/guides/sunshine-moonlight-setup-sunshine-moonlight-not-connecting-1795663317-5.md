@@ -35,8 +35,6 @@ After these changes, open Moonlight and refresh the host list. A correct result 
 
 If manual IP entry or firewall changes make things worse, revert to automatic discovery and restore the previous firewall rule, then retest. Keep a note of what you changed so you can undo it cleanly.
 
-For a guided diagnosis of your exact setup,
+For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

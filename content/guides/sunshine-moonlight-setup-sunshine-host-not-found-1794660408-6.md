@@ -33,8 +33,6 @@ After these checks, restart both Sunshine and Moonlight. The host should appear 
 
 ## Rollback and Recovery
 
-If you changed firewall rules or network settings, revert them to the previous state before further testing. Keep a note of the original configuration so you can restore it. For advanced diagnosis,
+If you changed firewall rules or network settings, revert them to the previous state before further testing. Keep a note of the original configuration so you can restore it. For advanced diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

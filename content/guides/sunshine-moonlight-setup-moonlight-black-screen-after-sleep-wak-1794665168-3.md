@@ -33,8 +33,6 @@ After each change, reconnect Moonlight and look for the desktop. A successful fi
 
 ## Rollback and Recovery
 
-If a change makes things worse, revert it. For example, if switching encoders causes artifacts, switch back. Restart Sunshine after any rollback. This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** check helps you isolate the failure without guesswork. For personalized assistance,
+If a change makes things worse, revert it. For example, if switching encoders causes artifacts, switch back. Restart Sunshine after any rollback. This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** check helps you isolate the failure without guesswork. For personalized assistance, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

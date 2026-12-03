@@ -31,8 +31,6 @@ Put the host to sleep, wake it, wait ten seconds, then connect from Moonlight. Y
 
 If the new encoder or display setting makes things worse, revert to the previous encoder and display selection in Sunshine, restart the service, and reconnect. Keep a note of the original values before changing them.
 
-If the frame is still black after these checks,
+If the frame is still black after these checks, [ask for help](/#consult) with your Sunshine log and display settings.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Sunshine log and display settings.

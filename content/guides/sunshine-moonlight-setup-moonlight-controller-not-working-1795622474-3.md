@@ -30,10 +30,8 @@ Launch a simple game or a controller tester on the host. Press buttons and obser
 ## Rollback and recovery
 If you recently updated Sunshine or Moonlight, roll back to the previous version. Reinstall the controller drivers on the host. As a last resort, reset Moonlight's settings to default.
 
-If the problem persists,
+If the problem persists, [ask for help](/#consult) for further assistance.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) for further assistance.
 
 Remember, a **moonlight controller not working** often stems from misconfigured input settings or interference from other software.

@@ -31,8 +31,6 @@ In the Sunshine log, look for encoder initialization errors or repeated capture 
 
 Keep the host display awake, reconnect from Moonlight, and confirm you see the desktop within a few seconds. Then let the host sleep once and wake it with input, and reconnect again. If the frame returns, the fix holds. If the **moonlight black screen after sleep** returns, capture the Sunshine log from the wake moment and review the capture source line.
 
-If the frame is still black after these checks,
+If the frame is still black after these checks, [ask for help](/#consult) with your log excerpt and display configuration.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your log excerpt and display configuration.

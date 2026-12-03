@@ -31,8 +31,6 @@ If input still fails, restart both Sunshine and Moonlight, then re-pair the clie
 
 ## Final verification
 
-After adjustments, launch a stream and test all buttons and axes in the host's tester. If everything registers, the fix is complete. If not,
+After adjustments, launch a stream and test all buttons and axes in the host's tester. If everything registers, the fix is complete. If not, [ask for help](/#consult) with your logs for further diagnosis.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your logs for further diagnosis.

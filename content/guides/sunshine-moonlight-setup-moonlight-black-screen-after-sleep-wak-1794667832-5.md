@@ -33,8 +33,6 @@ Put the host to sleep, wake it, and reconnect Moonlight. You should see the desk
 
 ## Rollback and recovery
 
-If changes make things worse, revert encoder settings and restart Sunshine. If unsure,
+If changes make things worse, revert encoder settings and restart Sunshine. If unsure, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

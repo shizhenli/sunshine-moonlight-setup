@@ -33,8 +33,6 @@ After each change, disconnect and reconnect Moonlight. A successful test shows y
 
 ## Rollback and Recovery
 
-If a configuration change breaks streaming entirely, restore your previous Sunshine settings from backup or reset to defaults. For persistent issues,
+If a configuration change breaks streaming entirely, restore your previous Sunshine settings from backup or reset to defaults. For persistent issues, [ask for help](/#consult) with your logs. This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** check should resolve most post-sleep black frames.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your logs. This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** check should resolve most post-sleep black frames.

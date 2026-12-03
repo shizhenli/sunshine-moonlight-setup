@@ -33,8 +33,6 @@ In Moonlight, choose "Add Host" and enter the host's IPv4 address directly. If p
 
 ## Rollback and recovery
 
-If a firewall or router change makes things worse, revert it and re-test the direct-IP method before continuing. For guided diagnosis,
+If a firewall or router change makes things worse, revert it and re-test the direct-IP method before continuing. For guided diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

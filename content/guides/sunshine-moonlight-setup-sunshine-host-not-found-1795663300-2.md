@@ -33,8 +33,6 @@ Restart both Sunshine and Moonlight. On Moonlight, refresh the host list. If the
 
 ## Rollback and Recovery
 
-If changes to adapter selection or firewall rules break streaming, revert to the previous adapter and re-enable the original firewall profile. Keep a note of the working configuration before further edits. For persistent **sunshine host not found** cases,
+If changes to adapter selection or firewall rules break streaming, revert to the previous adapter and re-enable the original firewall profile. Keep a note of the working configuration before further edits. For persistent **sunshine host not found** cases, [ask for help](/#consult) with your network details and Sunshine logs.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your network details and Sunshine logs.

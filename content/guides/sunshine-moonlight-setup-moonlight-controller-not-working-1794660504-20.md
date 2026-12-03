@@ -33,8 +33,6 @@ Start a stream and press a single direction on the controller. Expected result: 
 
 ## Rollback and recovery
 
-If changes make things worse, revert the input backend to its previous setting and restart the service. Keep a note of the original configuration so you can restore it. If the controller still fails after these checks,
+If changes make things worse, revert the input backend to its previous setting and restart the service. Keep a note of the original configuration so you can restore it. If the controller still fails after these checks, [ask for help](/#consult) with your client and host details.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your client and host details.

@@ -31,8 +31,6 @@ On the host, start a short local screen recording or open a window with a moving
 
 If restarting Sunshine makes things worse, stop the service, restore your previous display and encoder settings, and reboot the host before trying again. Keep a note of the working resolution so you can return to it.
 
-If the frame counter still stays at zero after these checks,
+If the frame counter still stays at zero after these checks, [ask for help](/#consult) with your Sunshine log and display settings.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Sunshine log and display settings.

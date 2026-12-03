@@ -29,8 +29,6 @@ Reconnect Moonlight and watch the first five seconds. You should see the host de
 
 ## Rollback and recovery
 
-If restarting the service makes things worse, stop Sunshine and reboot the host, then start Sunshine manually. Keep the previous working display configuration so you can restore it if a virtual display change caused the black frame. For a guided diagnosis,
+If restarting the service makes things worse, stop Sunshine and reboot the host, then start Sunshine manually. Keep the previous working display configuration so you can restore it if a virtual display change caused the black frame. For a guided diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

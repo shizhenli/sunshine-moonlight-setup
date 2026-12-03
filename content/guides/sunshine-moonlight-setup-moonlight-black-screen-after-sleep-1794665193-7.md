@@ -29,10 +29,8 @@ Put the host to sleep, wake it, and wait until the local desktop is fully drawn 
 
 ## Rollback and recovery
 
-If changes make things worse, restore your previous Sunshine display and encoder settings and restart the service. Keep a note of the working configuration so you can return to it after future sleep cycles. For a guided diagnosis of your specific setup,
+If changes make things worse, restore your previous Sunshine display and encoder settings and restart the service. Keep a note of the working configuration so you can return to it after future sleep cycles. For a guided diagnosis of your specific setup, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).
 
 A persistent **moonlight black screen after sleep** usually clears once the host frame is confirmed locally and Sunshine is pointed at the live display.

@@ -33,8 +33,6 @@ After any change, restart Moonlight, refresh, and confirm the host appears and a
 
 ## Rollback note
 
-If a firewall or router change makes things worse, revert that single change and retest before trying anything else. If pairing still fails after these checks,
+If a firewall or router change makes things worse, revert that single change and retest before trying anything else. If pairing still fails after these checks, [ask for help](/#consult) with your host OS, network layout, and exact error text so the **sunshine moonlight not connecting** issue can be diagnosed precisely.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, network layout, and exact error text so the **sunshine moonlight not connecting** issue can be diagnosed precisely.

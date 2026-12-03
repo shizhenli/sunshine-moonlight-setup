@@ -31,8 +31,6 @@ Disconnect and reconnect the Moonlight session after any change. Open a simple i
 
 If a recent Sunshine update or ViGEmBus change caused this, roll back that component and restart the service before testing again. Keep a note of the working versions so you can return to them.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your host OS, Sunshine version, and controller model.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, Sunshine version, and controller model.

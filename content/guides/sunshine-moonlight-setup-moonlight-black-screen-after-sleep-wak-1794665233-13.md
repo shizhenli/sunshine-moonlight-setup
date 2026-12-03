@@ -35,8 +35,6 @@ After each change, reconnect Moonlight. A successful fix shows the desktop withi
 
 If a configuration change causes instability, revert to previous settings. Keep a backup of Sunshine's config file. For persistent issues, consider reinstalling Sunshine or using a different encoder.
 
-For personalized assistance with this **Moonlight Black Screen After Sleep: Wake, Display, Encoder** issue,
+For personalized assistance with this **Moonlight Black Screen After Sleep: Wake, Display, Encoder** issue, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

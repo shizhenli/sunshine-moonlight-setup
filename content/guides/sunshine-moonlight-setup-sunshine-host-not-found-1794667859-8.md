@@ -35,8 +35,6 @@ After any change, return to Moonlight and refresh the host list. Success means t
 
 If a firewall or router change makes things worse, revert that single change before trying another. Keep a note of the original rule so you can restore it.
 
-If these checks do not isolate the failure,
+If these checks do not isolate the failure, [ask for help](/#consult) with your ping result and port status.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your ping result and port status.

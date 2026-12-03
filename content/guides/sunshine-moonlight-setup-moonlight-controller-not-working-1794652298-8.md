@@ -31,8 +31,6 @@ Open a simple test target on the host, such as a controller tester page or the h
 
 If you changed input settings, revert them one at a time and retest after each change. Keep a note of the last working configuration so you can restore it quickly.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your Moonlight and Sunshine versions and the results of the verification test.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Moonlight and Sunshine versions and the results of the verification test.

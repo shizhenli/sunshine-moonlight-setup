@@ -33,8 +33,6 @@ Restart Sunshine on the host, then refresh Moonlight. The host should appear wit
 
 ## Rollback Note
 
-If you changed firewall or router settings, revert them one at a time and retest to isolate the cause. If the issue persists, this **sunshine host not found** error may require deeper network inspection. For personalized diagnostics,
+If you changed firewall or router settings, revert them one at a time and retest to isolate the cause. If the issue persists, this **sunshine host not found** error may require deeper network inspection. For personalized diagnostics, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

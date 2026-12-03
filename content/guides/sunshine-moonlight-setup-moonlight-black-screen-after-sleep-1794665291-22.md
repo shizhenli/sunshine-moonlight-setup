@@ -29,10 +29,8 @@ Put the host to sleep, wake it, and reconnect Moonlight without touching any oth
 
 ## Rollback and recovery
 
-If a change makes things worse, stop the Sunshine service, restore your previous display and encoder settings, and restart it. Keep a note of the last working configuration so you can return to it. For a guided diagnosis of your specific host,
+If a change makes things worse, stop the Sunshine service, restore your previous display and encoder settings, and restart it. Keep a note of the last working configuration so you can return to it. For a guided diagnosis of your specific host, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).
 
 A persistent **moonlight black screen after sleep** almost always clears once the host display is forced awake and the capture source is confirmed before reconnecting.

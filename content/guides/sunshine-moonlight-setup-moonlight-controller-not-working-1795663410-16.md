@@ -31,8 +31,6 @@ Start a stream and open a simple controller test page or game on the host. Press
 
 If changes made things worse, revert the input driver selection or reinstall the previous driver version, then restart Sunshine. Keep a note of working settings before experimenting.
 
-If these steps do not restore input,
+If these steps do not restore input, [ask for help](/#consult) with your Moonlight and Sunshine versions and what the verification test showed.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Moonlight and Sunshine versions and what the verification test showed.

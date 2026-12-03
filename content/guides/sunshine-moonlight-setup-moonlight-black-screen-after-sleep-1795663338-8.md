@@ -33,8 +33,6 @@ With the host desktop visible and the correct display selected, start a stream a
 
 ## Rollback note
 
-If your changes make things worse, restore the previous display selection in Sunshine and restart the service. For a persistent **moonlight black screen after sleep**,
+If your changes make things worse, restore the previous display selection in Sunshine and restart the service. For a persistent **moonlight black screen after sleep**, [ask for help](/#consult) with your host display and session details.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host display and session details.

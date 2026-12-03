@@ -39,8 +39,6 @@ After adding the host manually, attempt to pair. If pairing succeeds, the connec
 
 If manual addition does not help, remove the manually added host from Moonlight and restart both Sunshine and Moonlight. Revert any firewall changes you made for testing. Then retry the automatic discovery step.
 
-If the host remains invisible,
+If the host remains invisible, [ask for help](/#consult) with your network details and error messages.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your network details and error messages.

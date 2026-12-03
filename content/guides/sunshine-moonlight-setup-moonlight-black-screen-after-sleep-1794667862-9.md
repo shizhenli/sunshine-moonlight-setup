@@ -21,8 +21,6 @@ Next, check the Sunshine host's display state. Open the host's display settings 
 
 Run a verification test: on the host, open a bright window such as a file manager, reconnect from Moonlight, and confirm the window appears within ten seconds. If it does, the fix held. If the frame is still black, restart the Sunshine service on the host and repeat the test once.
 
-If the stream stays black after these checks, this is the **moonlight black screen after sleep** case that needs a controlled host-side diagnosis before more reconnects. Roll back any display or encoder change you made during testing, then restore your previous Sunshine configuration so the host returns to its last known working state. For guided help,
+If the stream stays black after these checks, this is the **moonlight black screen after sleep** case that needs a controlled host-side diagnosis before more reconnects. Roll back any display or encoder change you made during testing, then restore your previous Sunshine configuration so the host returns to its last known working state. For guided help, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

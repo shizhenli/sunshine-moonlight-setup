@@ -29,8 +29,6 @@ Disconnect Moonlight completely, then reconnect. A successful result is a live d
 
 ## Rollback and recovery
 
-If a recent Sunshine or GPU driver update came before the problem, roll it back and retest. Keep a note of the working version so you can return to it. If the black frame persists after these steps,
+If a recent Sunshine or GPU driver update came before the problem, roll it back and retest. Keep a note of the working version so you can return to it. If the black frame persists after these steps, [ask for help](/#consult) with your host OS, GPU, and Sunshine version.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, GPU, and Sunshine version.

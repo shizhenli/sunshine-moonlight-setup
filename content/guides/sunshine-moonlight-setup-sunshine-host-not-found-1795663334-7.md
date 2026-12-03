@@ -35,8 +35,6 @@ After adding the host manually, attempt to pair. A successful PIN prompt confirm
 
 If manual addition works but automatic discovery doesn't, revert any firewall changes you made and instead keep the manual host entry as a stable workaround. This avoids exposing ports unnecessarily.
 
-If these steps still leave you with a **sunshine host not found** error,
+If these steps still leave you with a **sunshine host not found** error, [ask for help](/#consult) with your network details and Sunshine logs.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your network details and Sunshine logs.

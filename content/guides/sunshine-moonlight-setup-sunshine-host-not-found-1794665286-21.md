@@ -33,8 +33,6 @@ Restart Sunshine, then restart the Moonlight client. Attempt discovery again. Su
 
 ## Rollback and recovery
 
-If changes make things worse, revert firewall rules and network profile changes to their previous state, then restart both services. Keep a note of the working IP and port before further edits. For guided diagnosis,
+If changes make things worse, revert firewall rules and network profile changes to their previous state, then restart both services. Keep a note of the working IP and port before further edits. For guided diagnosis, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

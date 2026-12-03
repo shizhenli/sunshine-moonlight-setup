@@ -33,8 +33,6 @@ After these checks, reconnect from Moonlight. You should see the host desktop wi
 
 ## Rollback and Recovery
 
-If changes to power settings cause issues, revert them. If the problem continues,
+If changes to power settings cause issues, revert them. If the problem continues, [ask for help](/#consult) for a guided diagnosis.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) for a guided diagnosis.

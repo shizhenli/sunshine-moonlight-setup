@@ -33,8 +33,6 @@ Start a stream and open a simple input tester or game menu on the host. Press on
 
 ## Rollback note
 
-If a recent Sunshine or Moonlight update caused the failure, reinstall the previous version and retest before changing more settings. If the checks above do not restore input,
+If a recent Sunshine or Moonlight update caused the failure, reinstall the previous version and retest before changing more settings. If the checks above do not restore input, [ask for help](/#consult) with your host OS, client device, and controller model.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, client device, and controller model.

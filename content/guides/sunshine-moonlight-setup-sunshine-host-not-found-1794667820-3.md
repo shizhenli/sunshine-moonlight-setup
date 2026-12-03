@@ -31,8 +31,6 @@ On the Moonlight client, use the "Add Host" option and manually enter the host's
 
 If you changed firewall or network settings, revert them one at a time to isolate the cause. Keep a note of the original configuration so you can restore it if needed. After any change, restart the Sunshine service and refresh Moonlight's host list.
 
-If the issue persists,
+If the issue persists, [ask for help](/#consult) for a guided diagnosis. Remember, a **sunshine host not found** error usually points to network isolation or firewall rules, not a broken installation.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) for a guided diagnosis. Remember, a **sunshine host not found** error usually points to network isolation or firewall rules, not a broken installation.

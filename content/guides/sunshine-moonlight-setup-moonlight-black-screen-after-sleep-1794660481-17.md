@@ -33,8 +33,6 @@ Reconnect from Moonlight and confirm you see the host desktop, then open a windo
 
 If a capture source change makes things worse, revert to the original display selection and restart the Sunshine service. Keep a local login available so you can always recover the host without the stream.
 
-If the host display never returns after sleep, treat it as a host power or GPU wake issue first. For a guided diagnosis of your exact setup,
+If the host display never returns after sleep, treat it as a host power or GPU wake issue first. For a guided diagnosis of your exact setup, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

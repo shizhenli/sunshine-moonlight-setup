@@ -33,8 +33,6 @@ After each change, reconnect Moonlight and check for a live desktop. If you see 
 
 ## Rollback and Recovery
 
-If switching the encoder resolves the issue, you can revert to the original encoder after a host reboot. If problems persist, restart the host to reset all states. For further assistance,
+If switching the encoder resolves the issue, you can revert to the original encoder after a host reboot. If problems persist, restart the host to reset all states. For further assistance, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

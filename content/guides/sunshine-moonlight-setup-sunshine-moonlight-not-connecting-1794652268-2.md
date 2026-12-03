@@ -33,8 +33,6 @@ After any change, fully close and reopen Moonlight, then refresh the host list. 
 
 ## Rollback note
 
-If a firewall or network change breaks other services, revert the last change and retest discovery before proceeding. For guided diagnosis of this **sunshine moonlight not connecting** issue,
+If a firewall or network change breaks other services, revert the last change and retest discovery before proceeding. For guided diagnosis of this **sunshine moonlight not connecting** issue, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

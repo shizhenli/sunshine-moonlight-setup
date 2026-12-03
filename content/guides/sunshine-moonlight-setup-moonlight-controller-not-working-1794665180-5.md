@@ -31,8 +31,6 @@ With the stream running, open a simple input tester on the host, such as a gamep
 
 If a recent Sunshine update or configuration change caused this, restore your previous Sunshine config backup and restart the host service. Keep the old config until the controller works again so you can revert cleanly.
 
-If these checks leave input still missing,
+If these checks leave input still missing, [ask for help](/#consult) with your client and host details.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your client and host details.

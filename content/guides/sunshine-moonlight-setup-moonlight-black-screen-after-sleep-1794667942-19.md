@@ -30,8 +30,6 @@ Start a stream in windowed mode at a lower resolution. If the desktop appears th
 ## Rollback note
 If a recent display or encoder change caused the problem, revert that single setting and retest before making further changes. This keeps the **moonlight black screen after sleep** diagnosis reversible.
 
-If these steps do not restore the frame,
+If these steps do not restore the frame, [ask for help](/#consult) with your host display layout and Sunshine version.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host display layout and Sunshine version.

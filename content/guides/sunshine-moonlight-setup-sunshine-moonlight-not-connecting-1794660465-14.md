@@ -29,8 +29,6 @@ After correcting one variable at a time, restart Sunshine, then reopen Moonlight
 
 ## Rollback and recovery
 
-If a firewall or network change makes things worse, revert that single change and restart both services. Keep a note of the original IP and port values so you can restore them. For a guided diagnosis of this **sunshine moonlight not connecting** state,
+If a firewall or network change makes things worse, revert that single change and restart both services. Keep a note of the original IP and port values so you can restore them. For a guided diagnosis of this **sunshine moonlight not connecting** state, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

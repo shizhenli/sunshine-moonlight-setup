@@ -33,8 +33,6 @@ After these steps, connect from Moonlight and move the mouse. You should see the
 
 ## Rollback and Recovery
 
-If changes cause new problems, revert to previous Sunshine settings. Keep a backup of the configuration file. For persistent issues, consult the Sunshine logs at `~/.config/sunshine/sunshine.log` (Linux) or `%ProgramData%\Sunshine\sunshine.log` (Windows). This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** guide helps you methodically restore streaming. If you need further assistance,
+If changes cause new problems, revert to previous Sunshine settings. Keep a backup of the configuration file. For persistent issues, consult the Sunshine logs at `~/.config/sunshine/sunshine.log` (Linux) or `%ProgramData%\Sunshine\sunshine.log` (Windows). This **Moonlight Black Screen After Sleep: Wake, Display, Encoder** guide helps you methodically restore streaming. If you need further assistance, [ask for help](/#consult).
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult).

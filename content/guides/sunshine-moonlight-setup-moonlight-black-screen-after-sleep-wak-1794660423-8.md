@@ -33,8 +33,6 @@ After each change, reconnect from Moonlight. A successful test shows the desktop
 
 ## Rollback and Recovery
 
-If changes worsen the issue, revert power settings to default and restart the host. For persistent problems,
+If changes worsen the issue, revert power settings to default and restart the host. For persistent problems, [ask for help](/#consult) with your logs. Always keep a backup of Sunshine configuration before editing.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your logs. Always keep a backup of Sunshine configuration before editing.

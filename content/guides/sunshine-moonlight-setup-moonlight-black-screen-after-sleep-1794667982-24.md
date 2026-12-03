@@ -27,8 +27,6 @@ Stop the stream, put the host to sleep, wake it, and wait 15 seconds before reco
 ## Rollback and recovery
 If changes make it worse, revert the display mode and restart Sunshine to its previous state. Keep a known-good dummy plug or virtual display configuration so you can restore streaming without rebooting.
 
-If the checks point to a configuration you cannot resolve,
+If the checks point to a configuration you cannot resolve, [ask for help](/#consult) with your host OS, GPU, and the output of the commands above.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your host OS, GPU, and the output of the commands above.

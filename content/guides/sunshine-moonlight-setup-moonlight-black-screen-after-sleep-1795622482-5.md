@@ -31,8 +31,6 @@ Disconnect Moonlight fully, wait ten seconds, and reconnect. If the stream shows
 
 If changes make things worse, revert the display mode or service restart to the previous state. Keep a local session open so you can recover without streaming.
 
-If the black frame persists after these checks,
+If the black frame persists after these checks, [ask for help](/#consult) with your Sunshine log excerpt and display state.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your Sunshine log excerpt and display state.

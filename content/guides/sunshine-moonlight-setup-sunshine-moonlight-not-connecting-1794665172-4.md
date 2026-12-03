@@ -33,8 +33,6 @@ After adjusting firewall or adding the host by IP, restart Moonlight and check i
 
 If manual IP entry works but automatic discovery still fails, revert any firewall changes you made and use the manual IP method as a stable workaround. Document the host IP so you can reconnect without discovery.
 
-If these steps do not resolve the issue,
+If these steps do not resolve the issue, [ask for help](/#consult) with your network details and Sunshine logs.
 
 ![A Windows gaming PC with Sunshine and a Moonlight client showing stream settings](/images/service-detail-960.webp "Sunshine host and Moonlight client test")
-
-[Ask for help](/#consult) with your network details and Sunshine logs.
